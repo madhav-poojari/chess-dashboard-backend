@@ -51,6 +51,13 @@ func NewGormStore(cfg *config.Config) (*Store, error) {
 		&models.BlogTag{},
 		&models.BlogTagMapping{},
 		&models.BlogImage{},
+		// Outdoor Classroom (oc_ tables)
+		&models.OCAdmin{},
+		&models.OCRefreshToken{},
+		&models.OCEvent{},
+		&models.OCAlbum{},
+		&models.OCPhoto{},
+		&models.OCContent{},
 	); err != nil {
 		return nil, err
 	}

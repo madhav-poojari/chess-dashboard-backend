@@ -1,0 +1,56 @@
+# Laptop demo of the Outdoor Classroom API with its own throwaway database.
+# It does not touch the chess docker-compose files or any real database.
+#   docker compose -f outdoor-compose.yml up -d --build api
+#   docker compose -f outdoor-compose.yml run --rm setup seed
+#   docker compose -f outdoor-compose.yml run --rm setup admin you@mail.com
+name: outdoor-demo
+
+x-env: &env
+  DATABASE_URL: postgres://postgres:postgres@db:5432/dashboard?sslmode=disable
+  JWT_SECRET: local-demo-only-not-for-real-servers
+  UPLOAD_DIR: /data/uploads
+
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: dashboard
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d dashboard"]
+      interval: 2s
+      retries: 30
+
+  api:
+    build: .
+    environment: *env
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - uploads:/data/uploads
+    depends_on:
+      db:
+        condition: service_healthy
+
+  setup:
+    image: golang:1.25-alpine
+    profiles: ["setup"]
+    working_dir: /src
+    entrypoint: ["go", "run", "./cmd/outdoor-setup"]
+    environment: *env
+    volumes:
+      - .:/src
+      - gomod:/go/pkg/mod
+      - gobuild:/root/.cache/go-build
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  db-data:
+  uploads:
+  gomod:
+  gobuild:

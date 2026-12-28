@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "title": "Experiences — Outdoor Classroom",
+    "description": "Three-hour city adventures to twelve-day journeys across India. Every Outdoor Classroom experience, in one place."
+  },
+  "hero": {
+    "label": "Experiences",
+    "heading": [
+      {
+        "text": "Short escapes to",
+        "style": "muted"
+      },
+      {
+        "text": "deep immersions."
+      }
+    ],
+    "lead": "Every experience is built around one idea: some lessons simply cannot be learned indoors. Pick a three-hour city adventure, a night under the stars, or a journey across India.",
+    "places": [
+      {
+        "text": "📍 Hyderabad",
+        "colour": "green"
+      },
+      {
+        "text": "Bengaluru",
+        "colour": "blue"
+      },
+      {
+        "text": "Hampi",
+        "colour": "yellow"
+      },
+      {
+        "text": "Badami",
+        "colour": "pink"
+      },
+      {
+        "text": "Sahyadris",
+        "colour": "purple"
+      },
+      {
+        "text": "Meghalaya",
+        "colour": "orange"
+      },
+      {
+        "text": "Chhattisgarh",
+        "colour": "green"
+      },
+      {
+        "text": "Himalayas",
+        "colour": "blue"
+      }
+    ]
+  },
+  "filters": {
+    "label": "Filter experiences",
+    "allCategories": "All",
+    "durationLabel": "Duration",
+    "anyDuration": "Any duration",
+    "ageLabel": "Age",
+    "ages": [
+      {
+        "value": "all",
+        "label": "Any age"
+      },
+      {
+        "value": "kids",
+        "label": "Kids (5–8)"
+      },
+      {
+        "value": "up-to-12",
+        "label": "Up to 12"
+      },
+      {
+        "value": "adults",
+        "label": "Adults & educators"
+      }
+    ]
+  },
+  "folders": [
+    {
+      "category": "in-city",
+      "sticker": "mud-approved"
+    },
+    {
+      "category": "overnight",
+      "sticker": "under-the-stars"
+    },
+    {
+      "category": "travel",
+      "sticker": "no-wifi-better-connection"
+    },
+    {
+      "category": "himalayan",
+      "sticker": "climb-it"
+    },
+    {
+      "category": "flagship",
+      "sticker": "certified-explorer"
+    }
+  ],
+  "labels": {
+    "experiencesCount": "experiences",
+    "onRequest": "On request",
+    "nextPrefix": "Next:",
+    "agePrefix": "Ages",
+    "cursor": "Peek inside"
+  },
+  "empty": {
+    "text": "No experiences match — try another filter, or",
+    "link": {
+      "label": "build a custom journey",
+      "href": "#"
+    }
+  },
+  "cta": {
+    "custom": {
+      "kicker": "Can’t find the one?",
+      "heading": "Because sometimes weirdly specific ideas become the best adventures.",
+      "text": "Birthdays, family reunions, festive escapes, a group of friends who want something different — tell us what you’re imagining and we’ll design it.",
+      "button": {
+        "label": "Build a custom journey →",
+        "href": "#"
+      }
+    },
+    "calendar": {
+      "kicker": "Next up",
+      "heading": "See what’s on the calendar this month.",
+      "link": {
+        "label": "Open calendar",
+        "href": "/calendar"
+      }
+    }
+  }
+}

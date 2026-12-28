@@ -1,0 +1,750 @@
+{
+  "categories": {
+    "in-city": {
+      "label": "In-city Experiences",
+      "short": "In-city",
+      "color": "green",
+      "blurb": "Three-hour adventures, right where you live."
+    },
+    "overnight": {
+      "label": "Overnight Escapes",
+      "short": "Overnight",
+      "color": "purple",
+      "blurb": "1–3 nights of campfires, stars and stories."
+    },
+    "travel": {
+      "label": "Travel Immersions",
+      "short": "Travel",
+      "color": "blue",
+      "blurb": "4–12 day journeys across India’s landscapes and cultures."
+    },
+    "himalayan": {
+      "label": "Himalayan Experiences",
+      "short": "Himalayan",
+      "color": "orange",
+      "blurb": "Thin air, big skies, slower days."
+    },
+    "flagship": {
+      "label": "Flagship Programs",
+      "short": "Flagship",
+      "color": "pink",
+      "blurb": "Our signature programs for families and educators."
+    }
+  },
+  "durations": {
+    "3h": {
+      "label": "3 hours",
+      "short": "3 hours"
+    },
+    "day": {
+      "label": "Day outing (8–10 hrs)",
+      "short": "Day outing"
+    },
+    "overnight": {
+      "label": "Overnight (1–3 nights)",
+      "short": "Overnight"
+    },
+    "multiday": {
+      "label": "Multi-day (4–12 days)",
+      "short": "Multi-day"
+    }
+  },
+  "programs": [
+    {
+      "slug": "leaf-peepers",
+      "name": "Leaf Peepers",
+      "real": "Nature Walk",
+      "category": "in-city",
+      "duration": "3h",
+      "age": "5+",
+      "image": "hikeHill",
+      "sticker": "nature-kid",
+      "essence": "Slow down long enough and a park becomes a jungle. We walk, crouch, sniff and listen our way through a green patch of the city — and come back noticing things we’d walked past a hundred times.",
+      "activities": [
+        "Guided nature walk",
+        "Leaf & bark rubbing",
+        "Sound mapping",
+        "Nature journaling"
+      ],
+      "core": [
+        "Nature immersion",
+        "Observation",
+        "Curiosity"
+      ],
+      "venues": [
+        {
+          "name": "KBR National Park",
+          "city": "Hyderabad",
+          "photo": "forest"
+        },
+        {
+          "name": "Botanical Gardens",
+          "city": "Hyderabad",
+          "photo": "forestMtn"
+        },
+        {
+          "name": "Cubbon Park",
+          "city": "Bengaluru",
+          "photo": "hikeTrail"
+        }
+      ]
+    },
+    {
+      "slug": "summit-snack-club",
+      "name": "Summit Snack Club",
+      "real": "Hike",
+      "category": "in-city",
+      "duration": "3h",
+      "age": "5+",
+      "image": "hikeTrail",
+      "sticker": "climb-it",
+      "essence": "An early start, a short climb and the best breakfast you’ll eat all month — at the top. A beginner-friendly hike that proves big views don’t need big trips.",
+      "activities": [
+        "Sunrise hike",
+        "Trail games",
+        "Summit breakfast",
+        "Rock-hopping"
+      ],
+      "core": [
+        "Adventure",
+        "Fitness",
+        "Teamwork"
+      ],
+      "venues": [
+        {
+          "name": "Ananthagiri Hills",
+          "city": "Vikarabad",
+          "photo": "forestMtn"
+        },
+        {
+          "name": "Khajaguda Rocks",
+          "city": "Hyderabad",
+          "photo": "badamiRock"
+        },
+        {
+          "name": "Skandagiri",
+          "city": "Bengaluru",
+          "photo": "hikeHill"
+        }
+      ]
+    },
+    {
+      "slug": "spider-mode",
+      "name": "Spider Mode",
+      "real": "Rock Climbing",
+      "category": "in-city",
+      "duration": "3h",
+      "age": "8+",
+      "image": "climb",
+      "sticker": "climb-it",
+      "essence": "Fingers on granite, a rope you learn to trust, and a wall that looked impossible ten minutes ago. Certified instructors, proper gear, and a lot of cheering from below.",
+      "activities": [
+        "Bouldering",
+        "Top-rope climbing",
+        "Knot tying",
+        "Belay basics"
+      ],
+      "core": [
+        "Adventure",
+        "Courage",
+        "Trust"
+      ],
+      "venues": [
+        {
+          "name": "Khajaguda Rocks",
+          "city": "Hyderabad",
+          "photo": "badamiRock"
+        },
+        {
+          "name": "Turahalli",
+          "city": "Bengaluru",
+          "photo": "climb"
+        }
+      ]
+    },
+    {
+      "slug": "fibonacci-forest",
+      "name": "Fibonacci Forest",
+      "real": "Maths in Nature",
+      "category": "in-city",
+      "duration": "3h",
+      "age": "7+",
+      "image": "butterfly",
+      "sticker": "stay-curious",
+      "essence": "Spirals in sunflowers, symmetry in wings, fractals in ferns. Kids go hunting for the maths hiding in plain sight — and suddenly numbers have a reason to exist.",
+      "activities": [
+        "Pattern hunts",
+        "Measuring trees",
+        "Symmetry art",
+        "Estimation games"
+      ],
+      "core": [
+        "Learning",
+        "Logic",
+        "Observation"
+      ],
+      "venues": [
+        {
+          "name": "Botanical Gardens",
+          "city": "Hyderabad",
+          "photo": "forest"
+        },
+        {
+          "name": "Lalbagh",
+          "city": "Bengaluru",
+          "photo": "forestMtn"
+        }
+      ]
+    },
+    {
+      "slug": "bug-detectives",
+      "name": "Bug Detectives",
+      "real": "Insect Exploration",
+      "category": "in-city",
+      "duration": "3h",
+      "age": "5+",
+      "image": "bug",
+      "sticker": "stay-curious",
+      "essence": "Magnifying glasses out. Under every leaf is a tiny world with its own architects, hunters and hiders — and our young detectives are on the case.",
+      "activities": [
+        "Insect safari",
+        "Magnifier observation",
+        "Bug hotel building",
+        "Field sketching"
+      ],
+      "core": [
+        "Biodiversity",
+        "Curiosity",
+        "Science"
+      ],
+      "venues": [
+        {
+          "name": "KBR National Park",
+          "city": "Hyderabad",
+          "photo": "forest"
+        },
+        {
+          "name": "Ikigai Farms",
+          "city": "Ousapalle",
+          "photo": "farmBoy"
+        }
+      ]
+    },
+    {
+      "slug": "muddy-boots-farm-day",
+      "name": "Muddy Boots Farm Day",
+      "real": "Farm Experience",
+      "category": "in-city",
+      "duration": "day",
+      "age": "5+",
+      "image": "farmSheep",
+      "sticker": "mud-approved",
+      "essence": "Where does food actually come from? Kids sow, water, harvest, feed the animals and cook what they picked. Expect mud. Encourage mud.",
+      "activities": [
+        "Sowing & harvesting",
+        "Animal care",
+        "Composting",
+        "Outdoor cooking"
+      ],
+      "core": [
+        "Food systems",
+        "Sustainability",
+        "Life skills"
+      ],
+      "venues": [
+        {
+          "name": "Ikigai Farms",
+          "city": "Ousapalle",
+          "photo": "farmBoy"
+        },
+        {
+          "name": "Farm stay",
+          "city": "Shamirpet",
+          "photo": "farmSheep"
+        }
+      ]
+    },
+    {
+      "slug": "natures-architects",
+      "name": "Nature’s Architects",
+      "real": "Nature’s Architects",
+      "category": "in-city",
+      "duration": "3h",
+      "age": "7+",
+      "image": "bird",
+      "sticker": "certified-explorer",
+      "essence": "Weaver birds, termites, spiders and bees are the original engineers. We study how they build — then try (and hilariously fail, then succeed) to build like them.",
+      "activities": [
+        "Nest & hive study",
+        "Shelter building",
+        "Mud architecture",
+        "Design challenges"
+      ],
+      "core": [
+        "STEM",
+        "Design thinking",
+        "Teamwork"
+      ],
+      "venues": [
+        {
+          "name": "Ikigai Farms",
+          "city": "Ousapalle",
+          "photo": "farmBoy"
+        },
+        {
+          "name": "KBR National Park",
+          "city": "Hyderabad",
+          "photo": "forest"
+        }
+      ]
+    },
+    {
+      "slug": "starry-night",
+      "name": "Starry Night",
+      "real": "Star Gazing",
+      "category": "overnight",
+      "duration": "overnight",
+      "age": "5+",
+      "image": "starsTent",
+      "sticker": "under-the-stars",
+      "essence": "We learn how a telescope works, then point it at the moon, Saturn’s rings and whatever else the sky offers up — followed by farm activities, a campfire and a night under the stars.",
+      "activities": [
+        "Telescope basics",
+        "Stargazing",
+        "Moon & planet viewing",
+        "Water therapy",
+        "Campfire"
+      ],
+      "core": [
+        "Astronomy",
+        "Wonder",
+        "Nature immersion"
+      ],
+      "venues": [
+        {
+          "name": "Ikigai Farms",
+          "city": "Kukinda, Ousapalle",
+          "photo": "telescope"
+        },
+        {
+          "name": "Ananthagiri Hills",
+          "city": "Vikarabad",
+          "photo": "starsMan"
+        }
+      ]
+    },
+    {
+      "slug": "time-travellers",
+      "name": "Time Travellers",
+      "real": "Cultural & Heritage Exploration",
+      "category": "overnight",
+      "duration": "overnight",
+      "age": "8+",
+      "image": "hampiArch",
+      "sticker": "find-your-own-path",
+      "essence": "Old stones have the best stories. We wander forts, step-wells and temple towns with storytellers, sketchbooks and a lot of “wait, how did they build that?”",
+      "activities": [
+        "Heritage walks",
+        "Storytelling",
+        "Architecture sketching",
+        "Local food trails"
+      ],
+      "core": [
+        "History",
+        "Culture",
+        "Curiosity"
+      ],
+      "venues": [
+        {
+          "name": "Golconda Fort",
+          "city": "Hyderabad",
+          "photo": "hampiTemple"
+        },
+        {
+          "name": "Warangal Fort",
+          "city": "Warangal",
+          "photo": "hampi"
+        }
+      ]
+    },
+    {
+      "slug": "beyond-badami",
+      "name": "Beyond Badami",
+      "real": "Badami Caves",
+      "category": "overnight",
+      "duration": "overnight",
+      "age": "10+",
+      "image": "badami",
+      "sticker": "certified-explorer",
+      "essence": "Sandstone cliffs, 6th-century cave temples and a lake that glows at sunset. A blast from the past with some bouldering thrown in.",
+      "activities": [
+        "Cave temple exploration",
+        "Sandstone bouldering",
+        "Sunset lake walk",
+        "Sketching"
+      ],
+      "core": [
+        "Heritage",
+        "Adventure",
+        "Reflection"
+      ],
+      "venues": [
+        {
+          "name": "Badami",
+          "city": "Karnataka",
+          "photo": "badami"
+        },
+        {
+          "name": "Aihole & Pattadakal",
+          "city": "Karnataka",
+          "photo": "badamiRock"
+        }
+      ]
+    },
+    {
+      "slug": "monsoon-in-the-sahyadris",
+      "name": "Monsoon in the Sahyadris",
+      "real": "Sahyadris",
+      "category": "overnight",
+      "duration": "overnight",
+      "age": "10+",
+      "image": "sahyadri",
+      "sticker": "nature-kid",
+      "essence": "Waterfalls appear out of nowhere, the hills turn impossibly green and the clouds walk with you. A monsoon trek for those who don’t mind getting gloriously wet.",
+      "activities": [
+        "Monsoon trekking",
+        "Waterfall walks",
+        "Fort climbs",
+        "Campfire cooking"
+      ],
+      "core": [
+        "Adventure",
+        "Resilience",
+        "Nature immersion"
+      ],
+      "venues": [
+        {
+          "name": "Malshej Ghat",
+          "city": "Maharashtra",
+          "photo": "sahyadriRoad"
+        },
+        {
+          "name": "Rajmachi",
+          "city": "Maharashtra",
+          "photo": "sahyadri"
+        }
+      ]
+    },
+    {
+      "slug": "hues-of-hampi",
+      "name": "Hues of Hampi",
+      "real": "Hampi",
+      "category": "overnight",
+      "duration": "overnight",
+      "age": "8+",
+      "image": "hampi",
+      "sticker": "find-your-own-path",
+      "essence": "A boulder-strewn kingdom of ruins, coracle rides and sunsets that turn everything orange. History you can climb on.",
+      "activities": [
+        "Ruins exploration",
+        "Coracle ride",
+        "Bouldering",
+        "Sunset at Matanga Hill"
+      ],
+      "core": [
+        "Heritage",
+        "Adventure",
+        "Wonder"
+      ],
+      "venues": [
+        {
+          "name": "Hampi",
+          "city": "Karnataka",
+          "photo": "hampi"
+        },
+        {
+          "name": "Anegundi",
+          "city": "Karnataka",
+          "photo": "hampiArch"
+        }
+      ]
+    },
+    {
+      "slug": "into-the-sal-forest",
+      "name": "Into the Sal Forest",
+      "real": "Jungle Trek in Chhattisgarh",
+      "category": "travel",
+      "duration": "multiday",
+      "age": "12+",
+      "image": "forestMtn",
+      "sticker": "no-wifi-better-connection",
+      "essence": "Deep forest, tribal villages and waterfalls most maps forget. Days of walking under sal trees, nights of local food and stories.",
+      "activities": [
+        "Jungle trekking",
+        "Village homestays",
+        "Waterfall swims",
+        "Tribal craft workshops"
+      ],
+      "core": [
+        "Nature immersion",
+        "Culture",
+        "Self-reliance"
+      ],
+      "venues": [
+        {
+          "name": "Bastar",
+          "city": "Chhattisgarh",
+          "photo": "forestMtn"
+        },
+        {
+          "name": "Chitrakote Falls",
+          "city": "Chhattisgarh",
+          "photo": "meghFalls"
+        }
+      ]
+    },
+    {
+      "slug": "clouds-and-living-roots",
+      "name": "Clouds & Living Roots",
+      "real": "Explore Meghalaya",
+      "category": "travel",
+      "duration": "multiday",
+      "age": "12+",
+      "image": "meghBridge",
+      "sticker": "no-wifi-better-connection",
+      "essence": "Bridges grown from tree roots, rivers so clear the boats look like they float in air, and villages that live with the forest. The abode of clouds, on foot.",
+      "activities": [
+        "Living root bridge trek",
+        "River kayaking",
+        "Cave exploration",
+        "Village stays"
+      ],
+      "core": [
+        "Culture",
+        "Ecology",
+        "Adventure"
+      ],
+      "venues": [
+        {
+          "name": "Nongriat",
+          "city": "Meghalaya",
+          "photo": "meghBridge"
+        },
+        {
+          "name": "Dawki",
+          "city": "Meghalaya",
+          "photo": "meghRiver"
+        },
+        {
+          "name": "Cherrapunji",
+          "city": "Meghalaya",
+          "photo": "meghFalls"
+        }
+      ]
+    },
+    {
+      "slug": "ahobilam-spiritual-adventure",
+      "name": "Ahobilam Spiritual Adventure",
+      "real": "Ahobilam",
+      "category": "travel",
+      "duration": "multiday",
+      "age": "10+",
+      "image": "forest",
+      "sticker": "find-your-own-path",
+      "essence": "Nine cave temples scattered across the Nallamala forest, linked by streams, boulders and stairways. Half pilgrimage, half proper adventure.",
+      "activities": [
+        "Forest trekking",
+        "Temple circuit",
+        "Stream crossings",
+        "Mythology storytelling"
+      ],
+      "core": [
+        "Culture",
+        "Adventure",
+        "Reflection"
+      ],
+      "venues": [
+        {
+          "name": "Ahobilam",
+          "city": "Andhra Pradesh",
+          "photo": "forest"
+        },
+        {
+          "name": "Nallamala Forest",
+          "city": "Andhra Pradesh",
+          "photo": "deer"
+        }
+      ]
+    },
+    {
+      "slug": "thin-air-club",
+      "name": "Thin Air Club",
+      "real": "Himalayan Trek / Expedition",
+      "category": "himalayan",
+      "duration": "multiday",
+      "age": "12+",
+      "image": "himalaya",
+      "sticker": "climb-it",
+      "essence": "Meadows, glaciers and a summit morning you’ll never forget. A properly guided Himalayan trek that builds grit one switchback at a time.",
+      "activities": [
+        "High-altitude trekking",
+        "Camp craft",
+        "Navigation",
+        "Summit push"
+      ],
+      "core": [
+        "Adventure",
+        "Resilience",
+        "Leadership"
+      ],
+      "venues": [
+        {
+          "name": "Kedarkantha",
+          "city": "Uttarakhand",
+          "photo": "himalayaSnow"
+        },
+        {
+          "name": "Hampta Pass",
+          "city": "Himachal Pradesh",
+          "photo": "himalayaMeadow"
+        }
+      ]
+    },
+    {
+      "slug": "mountain-miles",
+      "name": "Mountain Miles",
+      "real": "Himalayan Road Trip",
+      "category": "himalayan",
+      "duration": "multiday",
+      "age": "10+",
+      "image": "himalayaDonkey",
+      "sticker": "find-your-own-path",
+      "essence": "Prayer flags, high passes, roadside chai and a playlist the whole van agrees on. The Himalaya at the speed of a road trip.",
+      "activities": [
+        "High-pass drives",
+        "Monastery visits",
+        "Short hikes",
+        "Village stays"
+      ],
+      "core": [
+        "Culture",
+        "Wonder",
+        "Togetherness"
+      ],
+      "venues": [
+        {
+          "name": "Spiti Valley",
+          "city": "Himachal Pradesh",
+          "photo": "himalayaDonkey"
+        },
+        {
+          "name": "Ladakh",
+          "city": "Ladakh",
+          "photo": "himalaya"
+        }
+      ]
+    },
+    {
+      "slug": "slow-mountain-days",
+      "name": "Slow Mountain Days",
+      "real": "Slow Travel",
+      "category": "himalayan",
+      "duration": "multiday",
+      "age": "All ages",
+      "image": "himalayaMeadow",
+      "sticker": "no-wifi-better-connection",
+      "essence": "No rush, no checklist. Village walks, long lunches, apple orchards and evenings that end whenever they end.",
+      "activities": [
+        "Village walks",
+        "Farm visits",
+        "Journaling",
+        "Local cooking"
+      ],
+      "core": [
+        "Slow living",
+        "Reflection",
+        "Culture"
+      ],
+      "venues": [
+        {
+          "name": "Landour",
+          "city": "Uttarakhand",
+          "photo": "himalayaMeadow"
+        },
+        {
+          "name": "Tirthan Valley",
+          "city": "Himachal Pradesh",
+          "photo": "meghRiver"
+        }
+      ]
+    },
+    {
+      "slug": "wild-together",
+      "name": "Wild Together",
+      "real": "Parent–Child Bonding",
+      "category": "flagship",
+      "duration": "overnight",
+      "age": "Kids 5+ with a parent",
+      "image": "parentChild",
+      "sticker": "mud-approved",
+      "essence": "One parent, one kid, zero screens. Pitch a tent together, cook together, get lost (a little) together — and go home with stories you’ll both tell for years.",
+      "activities": [
+        "Tent pitching",
+        "Trail challenges",
+        "Campfire cooking",
+        "Night walk"
+      ],
+      "core": [
+        "Bonding",
+        "Play",
+        "Nature immersion"
+      ],
+      "venues": [
+        {
+          "name": "Ikigai Farms",
+          "city": "Ousapalle",
+          "photo": "parentShoulders"
+        },
+        {
+          "name": "Ananthagiri Hills",
+          "city": "Vikarabad",
+          "photo": "bootsPath"
+        }
+      ]
+    },
+    {
+      "slug": "teach-outside-the-box",
+      "name": "Teach Outside the Box",
+      "real": "Educator Empowerment Program",
+      "category": "flagship",
+      "duration": "day",
+      "age": "Educators",
+      "image": "kidsDrawing",
+      "sticker": "learning-happens-outside",
+      "essence": "For teachers who want their students to look forward to Monday. Hands-on training in outdoor and experiential teaching you can use the very next day.",
+      "activities": [
+        "Outdoor lesson design",
+        "Facilitation skills",
+        "Risk management",
+        "Reflection circles"
+      ],
+      "core": [
+        "Pedagogy",
+        "Facilitation",
+        "Confidence"
+      ],
+      "venues": [
+        {
+          "name": "Your school campus",
+          "city": "Anywhere in India",
+          "photo": "kidsDrawing"
+        },
+        {
+          "name": "Ikigai Farms",
+          "city": "Ousapalle",
+          "photo": "farmBoy"
+        }
+      ]
+    }
+  ]
+}
