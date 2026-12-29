@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "title": "Photo Journal — Outdoor Classroom",
+    "description": "Photos from Outdoor Classroom trips and activities."
+  },
+  "label": "Photo journal",
+  "heading": [{ "text": "Fresh from", "style": "muted" }, { "text": "the trail." }],
+  "lead": "Every trip leaves a few good pictures behind. Open an album to see them all.",
+  "photoCountOne": "{count} photo",
+  "photoCountMany": "{count} photos",
+  "empty": "No albums yet. Check back soon.",
+  "open": "Open album",
+  "back": "All albums",
+  "notFound": "This album could not be found.",
+  "viewer": { "close": "Close", "previous": "Previous photo", "next": "Next photo", "open": "Open photo" }
+}

@@ -1,0 +1,591 @@
+{
+  "meta": {
+    "title": "For Schools — Outdoor Classroom",
+    "description": "Curriculum-aligned outdoor learning experiences for schools: nature, leadership, STEM, wellbeing, culture and sustainability."
+  },
+  "hero": {
+    "tagPins": [
+      {
+        "text": "CBSE · ICSE · IB",
+        "colour": "green",
+        "rotate": -4,
+        "depth": 6,
+        "position": {
+          "top": "40px",
+          "left": "18%"
+        }
+      },
+      {
+        "text": "NEP 2020 aligned",
+        "colour": "yellow",
+        "rotate": 3,
+        "depth": 8,
+        "position": {
+          "top": "56px",
+          "right": "18%"
+        }
+      }
+    ],
+    "notes": [
+      {
+        "text": "for schools ↗",
+        "background": "#FFE58A",
+        "rotate": -5,
+        "depth": 10,
+        "position": {
+          "left": "16%",
+          "top": "230px"
+        }
+      },
+      {
+        "text": "↖ across India",
+        "background": "var(--blue)",
+        "rotate": 4,
+        "depth": 10,
+        "position": {
+          "right": "17%",
+          "top": "240px"
+        }
+      }
+    ],
+    "photos": [
+      {
+        "photo": "kidsDrawing",
+        "alt": "Children drawing outdoors",
+        "caption": "class of today",
+        "rotate": -7,
+        "depth": 14,
+        "position": {
+          "left": "2%",
+          "top": "120px"
+        },
+        "tape": "tape--blue",
+        "tapePosition": {
+          "top": "-10px",
+          "left": "-12px",
+          "transform": "rotate(-35deg)"
+        }
+      },
+      {
+        "photo": "bug",
+        "alt": "A beetle on a leaf",
+        "caption": "found it!",
+        "rotate": 6,
+        "depth": 14,
+        "position": {
+          "right": "2%",
+          "top": "150px"
+        },
+        "tape": "",
+        "tapePosition": {
+          "top": "-10px",
+          "right": "-12px",
+          "transform": "rotate(35deg)"
+        }
+      }
+    ],
+    "kicker": "we believe",
+    "title": "Education Should Be Experienced",
+    "subtitle": "not just taught.",
+    "lead": {
+      "before": "The world students are entering demands far more than academic excellence.",
+      "highlight": "Confidence. Adaptability. Leadership. Emotional intelligence. Creativity. Environmental awareness.",
+      "after": "We design immersive learning experiences that help schools build exactly that."
+    },
+    "button": {
+      "label": "Explore our learning framework",
+      "href": "#pathways"
+    }
+  },
+  "gap": {
+    "kicker": "the gap",
+    "heading": [
+      {
+        "text": "The Skills Students Need Are Often The Skills Schools"
+      },
+      {
+        "text": "Struggle",
+        "style": "hl"
+      },
+      {
+        "text": "To Teach."
+      }
+    ],
+    "inside": {
+      "title": "Inside a classroom",
+      "items": [
+        "Memorisation",
+        "Theory",
+        "Structured learning",
+        "Predictable outcomes"
+      ]
+    },
+    "outside": {
+      "title": "Outside the classroom",
+      "items": [
+        "Problem solving",
+        "Leadership",
+        "Resilience",
+        "Collaboration",
+        "Adaptability",
+        "Curiosity"
+      ],
+      "note": "The future belongs to students who can do more than score well."
+    }
+  },
+  "pathways": {
+    "kicker": "learning pathways",
+    "heading": [
+      {
+        "text": "Learning Experiences",
+        "style": "muted"
+      },
+      {
+        "text": "Designed For The Real World."
+      }
+    ],
+    "intro": "Today’s students need to think critically, adapt, solve real problems, collaborate, understand themselves and engage meaningfully with the world. Tap a pathway to explore its programs.",
+    "items": [
+      {
+        "title": "Nature & Ecological Intelligence",
+        "tagline": "Because students protect what they understand.",
+        "photo": "bird",
+        "emoji": "🌿",
+        "colour": "green",
+        "intro": "Nature is one of the most powerful classrooms we have. These experiences help students move beyond textbook science and build a direct understanding of ecosystems, biodiversity, environmental relationships, and the natural systems that sustain life.",
+        "builds": [
+          "🔭 Ecological awareness",
+          "👀 Observation skills",
+          "🧪 Scientific inquiry",
+          "🕸 Systems thinking",
+          "🌍 Environmental responsibility"
+        ],
+        "programs": [
+          {
+            "name": "Young Naturalist Trail",
+            "text": "A hands-on introduction to ecosystems where students observe insects, plants, birds, soil systems, and biodiversity through guided nature exploration.",
+            "focus": [
+              "Observation",
+              "Biodiversity awareness",
+              "Curiosity-driven learning"
+            ]
+          },
+          {
+            "name": "Biodiversity Mapping & Citizen Science",
+            "text": "Students document species in a real ecosystem and contribute meaningful data to ongoing citizen science initiatives.",
+            "focus": [
+              "Ecology",
+              "Data collection",
+              "Scientific observation",
+              "Conservation awareness"
+            ]
+          },
+          {
+            "name": "Bird Watching & Wilderness Hikes",
+            "text": "An immersive outdoor journey helping students understand habitats, species behaviour, migration, and environmental interdependence.",
+            "focus": [
+              "Wildlife observation",
+              "Patience",
+              "Ecological understanding"
+            ]
+          },
+          {
+            "name": "Farm & Food Systems",
+            "text": "Students trace the journey of food from soil to plate through farming, composting, harvesting, and outdoor cooking experiences.",
+            "focus": [
+              "Food systems",
+              "Sustainability",
+              "Composting",
+              "Water literacy",
+              "Practical life skills"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Leadership, Adventure & Confidence",
+        "tagline": "Because confidence is built by doing difficult things.",
+        "photo": "climb",
+        "emoji": "🧗",
+        "colour": "orange",
+        "intro": "Growth rarely happens in comfortable environments. These programs challenge students physically and mentally while helping them develop resilience, leadership skills, collaboration, decision-making, and confidence under uncertainty.",
+        "builds": [
+          "🧭 Leadership",
+          "🦁 Courage",
+          "🧩 Problem solving",
+          "🤝 Teamwork",
+          "🌀 Adaptability",
+          "💪 Resilience"
+        ],
+        "programs": [
+          {
+            "name": "Leadership & Collaboration Expedition",
+            "text": "Challenge-based outdoor journeys where students work together to solve problems, navigate unfamiliar environments, and make decisions collectively.",
+            "focus": [
+              "Leadership",
+              "Communication",
+              "Team collaboration",
+              "Decision making"
+            ]
+          },
+          {
+            "name": "Adventure Challenge Programs",
+            "text": "Obstacle-based and outdoor challenge activities designed to help students navigate fear, discomfort, and physical challenge safely.",
+            "focus": [
+              "Confidence",
+              "Risk management",
+              "Mental resilience"
+            ]
+          },
+          {
+            "name": "Multi-Day Expeditions",
+            "text": "Immersive overnight journeys where students step outside routine and learn independence through real-world outdoor living.",
+            "focus": [
+              "Self-reliance",
+              "Adaptability",
+              "Leadership",
+              "Independence"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "STEM in the Wild",
+        "tagline": "Because science makes more sense when students experience it.",
+        "photo": "telescope",
+        "emoji": "🔬",
+        "colour": "blue",
+        "intro": "The most meaningful STEM education happens when students interact directly with the systems they are learning about. These experiences take science, engineering, geography, and technology beyond classroom theory into the real world.",
+        "builds": [
+          "⚙️ Applied STEM skills",
+          "💡 Innovation",
+          "📐 Spatial reasoning",
+          "🧩 Problem solving",
+          "🛰 Technology literacy"
+        ],
+        "programs": [
+          {
+            "name": "Tech & GeoSTEM In The Wild",
+            "text": "Students combine technology with field learning through geospatial tools, outdoor problem solving, and technology-led exploration.",
+            "focus": [
+              "Applied STEM",
+              "Mapping",
+              "Innovation",
+              "Technology awareness"
+            ]
+          },
+          {
+            "name": "Drone Flying & Flight Safety",
+            "text": "Students learn drone operation, flight planning, safety systems, and real-world applications of aerial technology.",
+            "focus": [
+              "Drone technology",
+              "Flight systems",
+              "Responsible technology use"
+            ]
+          },
+          {
+            "name": "GPS Navigation Challenge",
+            "text": "Students navigate terrain using coordinates, maps, and navigation systems without relying on visual markers.",
+            "focus": [
+              "GPS navigation",
+              "Spatial reasoning",
+              "Independent problem solving"
+            ]
+          },
+          {
+            "name": "GIS Mapping & Data Visualisation",
+            "text": "Students collect field data and learn how geographic information systems are used to understand environments and make decisions.",
+            "focus": [
+              "Geospatial technology",
+              "Data analysis",
+              "Mapping systems"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Social Emotional Learning & Wellbeing",
+        "tagline": "Because emotional intelligence matters as much as academic intelligence.",
+        "photo": "parentChild",
+        "emoji": "🧠",
+        "colour": "pink",
+        "intro": "Schools today face a growing need to support student wellbeing, emotional regulation, self-awareness, peer relationships, and mental resilience. These experiences use nature and outdoor immersion as spaces for honest reflection and emotional growth.",
+        "builds": [
+          "🪞 Self-awareness",
+          "💛 Emotional intelligence",
+          "📝 Reflection",
+          "🧘 Mindfulness",
+          "🤲 Empathy",
+          "🌱 Mental resilience"
+        ],
+        "programs": [
+          {
+            "name": "Emotional Compass Expedition",
+            "text": "A guided outdoor journey where students explore emotions through movement, reflection exercises, peer conversations, and facilitated emotional mapping.",
+            "focus": [
+              "Emotional literacy",
+              "Reflection",
+              "Peer empathy",
+              "Self-awareness"
+            ]
+          },
+          {
+            "name": "Wellness & Mindfulness Trails",
+            "text": "Sunrise hikes, journaling exercises, guided breathwork, and mindfulness practices designed around student wellbeing and reducing screen fatigue.",
+            "focus": [
+              "Mindfulness",
+              "Attention regulation",
+              "Mental wellbeing",
+              "Breath-body awareness"
+            ]
+          },
+          {
+            "name": "Outdoorland — Monthly Residential",
+            "text": "A recurring residential program combining outdoor challenge, design thinking, games, leadership development, and structured social emotional learning across the year.",
+            "focus": [
+              "Leadership",
+              "Reflection",
+              "Emotional growth",
+              "Community building"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Culture, Community & Real-World Learning",
+        "tagline": "Because some of the best teachers are people, places and lived experiences.",
+        "photo": "hampiArch",
+        "emoji": "🌍",
+        "colour": "purple",
+        "intro": "Learning becomes powerful when students engage directly with communities, history, local cultures, heritage, and the realities of life beyond familiar environments. These programs build empathy, perspective, curiosity, and real-world understanding.",
+        "builds": [
+          "🤲 Empathy",
+          "🗣 Communication",
+          "🏛 Cultural understanding",
+          "🔭 Perspective",
+          "🧑‍🤝‍🧑 Social awareness"
+        ],
+        "programs": [
+          {
+            "name": "Wild Tribes Camp",
+            "text": "Students spend several days immersed in a simulated tribal community where cooperation, collective responsibility, and group problem solving become central to survival and learning.",
+            "focus": [
+              "Community living",
+              "Collaboration",
+              "Empathy",
+              "Social awareness"
+            ]
+          },
+          {
+            "name": "Heritage Exploration Programs",
+            "text": "Students explore historical spaces, local heritage, architecture, and cultural stories through immersive field-based learning.",
+            "focus": [
+              "History",
+              "Cultural understanding",
+              "Curiosity",
+              "Observation"
+            ]
+          },
+          {
+            "name": "Bazaar Apprenticeship",
+            "text": "Students engage directly with local markets and communities to understand informal economies, trade systems, negotiation, and entrepreneurship.",
+            "focus": [
+              "Economics",
+              "Communication",
+              "Entrepreneurship",
+              "Real-world systems"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Sustainability, Service & Stewardship",
+        "tagline": "Because responsibility must be practised, not simply discussed.",
+        "photo": "meghRiver",
+        "emoji": "♻️",
+        "colour": "green",
+        "intro": "Environmental responsibility is not built through awareness campaigns alone. Students learn sustainability best when they directly participate in conservation work, environmental systems, food systems, and meaningful community service.",
+        "builds": [
+          "🌳 Environmental stewardship",
+          "🏘 Civic responsibility",
+          "🕸 Systems thinking",
+          "♻️ Sustainability literacy"
+        ],
+        "programs": [
+          {
+            "name": "Stewardship & Service Expedition",
+            "text": "Students participate in meaningful environmental restoration through lake or forest clean-up combined with real ecological data collection.",
+            "focus": [
+              "Conservation",
+              "Waste systems",
+              "Environmental responsibility",
+              "Citizen science"
+            ]
+          },
+          {
+            "name": "Water & River Adventure",
+            "text": "Students learn water safety, kayaking or rafting, while studying aquatic ecosystems and water quality through scientific testing.",
+            "focus": [
+              "Water ecology",
+              "Environmental testing",
+              "Risk awareness",
+              "Scientific observation"
+            ]
+          },
+          {
+            "name": "Conservation Projects",
+            "text": "Hands-on environmental engagement focused on sustainability, restoration work, biodiversity protection, and long-term ecological understanding.",
+            "focus": [
+              "Conservation",
+              "Stewardship",
+              "Systems thinking",
+              "Sustainability practice"
+            ]
+          }
+        ]
+      }
+    ],
+    "formatsLabel": "we run these as…",
+    "formats": [
+      {
+        "text": "🏫 In-school sessions",
+        "colour": "yellow"
+      },
+      {
+        "text": "🚌 Day trips",
+        "colour": "green"
+      },
+      {
+        "text": "⛺ Overnight camps",
+        "colour": "purple"
+      },
+      {
+        "text": "👩‍🏫 Teacher training",
+        "colour": "blue"
+      },
+      {
+        "text": "🩹 First aid & survival camps",
+        "colour": "orange"
+      },
+      {
+        "text": "📅 Year-long partnerships",
+        "colour": "pink"
+      }
+    ]
+  },
+  "frameworks": {
+    "tabs": [
+      {
+        "label": "✦ Frameworks",
+        "background": "#2F5BFF",
+        "color": "#fff"
+      },
+      {
+        "label": "✦ Outcomes",
+        "background": "var(--ink)",
+        "color": "#fff"
+      }
+    ],
+    "kicker": "● DESIGNED AROUND",
+    "heading": "Real Educational Frameworks.",
+    "text": "Every experience is designed keeping educational frameworks and real student development outcomes in mind.",
+    "items": [
+      "CBSE",
+      "ICSE",
+      "IB Curriculum",
+      "NEP 2020",
+      "Experiential Learning Models",
+      "SEL Frameworks"
+    ],
+    "note": "Because meaningful learning should be intentional, not accidental."
+  },
+  "outdoorLab": {
+    "kicker": "case study · the outdoor lab",
+    "heading": [
+      {
+        "text": "What If The School Campus"
+      },
+      {
+        "text": "Became",
+        "style": "hl"
+      },
+      {
+        "text": "The Classroom?"
+      }
+    ],
+    "intro": "In partnership with Hasanat High School, we spent a year reimagining how unused school spaces could become living, breathing learning environments.",
+    "phases": [
+      {
+        "title": "Observation",
+        "text": "How do students actually engage with physical spaces?",
+        "photo": "kidsDrawing",
+        "caption": "[client photo]",
+        "rotate": 3,
+        "tapes": [
+          "",
+          "tape--blue"
+        ]
+      },
+      {
+        "title": "Design Thinking",
+        "text": "Designing spaces for curiosity and hands-on learning.",
+        "photo": "butterfly",
+        "caption": "[client photo]",
+        "rotate": -4,
+        "tapes": [
+          "tape--pink",
+          ""
+        ]
+      },
+      {
+        "title": "Building the Outdoor Lab",
+        "text": "Creating functional learning ecosystems.",
+        "photo": "farmBoy",
+        "caption": "[client photo]",
+        "rotate": 4,
+        "tapes": [
+          "tape--blue",
+          ""
+        ]
+      },
+      {
+        "title": "Year-long Engagement",
+        "text": "Students interacting continuously with the environment.",
+        "photo": "bug",
+        "caption": "[client photo]",
+        "rotate": -3,
+        "tapes": [
+          "",
+          "tape--pink"
+        ]
+      }
+    ],
+    "resultLabel": "the result",
+    "results": [
+      {
+        "text": "Learning became visible.",
+        "colour": "yellow"
+      },
+      {
+        "text": "Students interacted instead of memorising.",
+        "colour": "green"
+      },
+      {
+        "text": "School infrastructure itself became educational.",
+        "colour": "blue"
+      }
+    ]
+  },
+  "finale": {
+    "heading": "What If Learning Felt More Alive?",
+    "text": "We partner with schools looking to build students who are not only academically strong — but prepared for the real world.",
+    "primaryButton": {
+      "label": "Build a program for your school →",
+      "href": "https://wa.me/918501801995?text=Hi%2C%20I%27d%20like%20to%20build%20a%20program%20for%20our%20school"
+    },
+    "secondaryButton": {
+      "label": "Speak to our team",
+      "href": "tel:+918501801995"
+    }
+  }
+}

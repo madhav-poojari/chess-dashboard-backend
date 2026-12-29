@@ -1,0 +1,61 @@
+{
+  "defaultProgram": "starry-night",
+  "whatsapp": "https://wa.me/918501801995",
+  "crumb": { "label": "Experiences", "href": "/programs" },
+  "labels": {
+    "essence": "The essence",
+    "glance": "At a glance",
+    "activities": "What you’ll do",
+    "core": "Core elements",
+    "venues": "Possible venues",
+    "previousVenue": "Previous venue",
+    "nextVenue": "Next venue",
+    "safety": "Safety first, always",
+    "questions": "Questions"
+  },
+  "facts": { "who": "Who it’s for", "duration": "Duration", "groupSize": "Group size", "category": "Category", "agePrefix": "Ages", "upTo": "Up to {count}", "usualGroupSize": "12–25" },
+  "coreIcons": ["🌿", "🧭", "🔥", "⭐", "🧠", "🤝"],
+  "safety": [
+    { "colour": "green", "title": "Trained facilitators", "text": "Every group is led by educators trained in wilderness first aid and child engagement." },
+    { "colour": "yellow", "title": "Low ratios", "text": "A low participant-to-facilitator ratio keeps everyone within sight and supported." },
+    { "colour": "blue", "title": "Planned for the unplanned", "text": "Risk assessments, first-aid kits and emergency plans for every route and venue." }
+  ],
+  "faq": [
+    { "question": "How do you ensure safety during the programs?", "answer": "All activities are carefully planned and supervised by experienced educators trained in first aid and outdoor safety. We run thorough risk assessments, brief every participant on safety, use appropriate gear, and keep a low participant-to-instructor ratio." },
+    { "question": "Are there any age restrictions?", "answer": "Each experience lists a recommended age so the challenge feels right. If you’re unsure whether it’s a fit, message us and we’ll help you choose." },
+    { "question": "What should we pack?", "answer": "We send a packing list after booking. Usually: comfortable shoes, a water bottle, a cap, a light jacket, and a sense of adventure." },
+    { "question": "Can parents join?", "answer": "Absolutely — many of our experiences welcome families, and Wild Together is designed specifically for a parent and child." },
+    { "question": "What is your cancellation policy?", "answer": "See our Refund & Cancellation Policy, or message us on WhatsApp and we’ll walk you through it." }
+  ],
+  "booking": {
+    "perPerson": "/ person",
+    "includesNote": "Includes {includes}",
+    "everything": "everything you need",
+    "dates": "Dates",
+    "where": "Where",
+    "departure": "Departure",
+    "return": "Return",
+    "includes": "Includes",
+    "seats": "{left} of {total} seats left",
+    "payUpi": "Pay via UPI QR →",
+    "payRazorpay": "Book with Razorpay →",
+    "bookingMessage": "Hi! I'd like to book {title} ({dates})",
+    "question": "Ask a question",
+    "otherDates": "Other dates",
+    "noDates": "No dates yet",
+    "noDatesNote": "This one runs on request — for schools, groups and families.",
+    "enquire": "Enquire on WhatsApp →",
+    "enquiryMessage": "Hi! I'm interested in {name}",
+    "seeCalendar": { "label": "See the calendar", "href": "/calendar" }
+  },
+  "upi": {
+    "title": "Scan to pay",
+    "close": "Close",
+    "placeholder": "[Client’s UPI QR code goes here]",
+    "after": "After paying, send the screenshot on",
+    "linkLabel": "WhatsApp",
+    "confirm": "to confirm your seat."
+  },
+  "more": { "heading": "Also coming up", "link": { "label": "Full calendar", "href": "/calendar" } },
+  "ticket": { "cursor": "View", "agePrefix": "Ages", "seatsLeft": "Only {count} seats left" }
+}

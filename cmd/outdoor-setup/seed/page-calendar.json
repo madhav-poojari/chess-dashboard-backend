@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "Calendar — Outdoor Classroom",
+    "description": "Upcoming Outdoor Classroom experiences — filter by city, duration and category."
+  },
+  "hero": {
+    "label": "Calendar",
+    "heading": [
+      { "text": "Join us for the", "style": "muted" },
+      { "text": "upcoming adventures." }
+    ],
+    "lead": "Pick a date, pack a bag. Tap a highlighted day to see what’s happening, or filter by city, duration and category."
+  },
+  "filters": {
+    "label": "Filter events",
+    "cityLabel": "City",
+    "allCities": "All cities",
+    "durationLabel": "Duration",
+    "anyDuration": "Any duration",
+    "categoryLabel": "Category",
+    "allCategories": "All categories"
+  },
+  "calendar": {
+    "previousMonth": "Previous month",
+    "nextMonth": "Next month",
+    "weekdays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+    "note": {
+      "text": "💡 Running a school trip or private group?",
+      "link": { "label": "We’ll schedule one for you", "href": "https://wa.me/918501801995" }
+    }
+  },
+  "list": {
+    "countOne": "{count} upcoming experience",
+    "countMany": "{count} upcoming experiences",
+    "showAllDates": "Show all dates",
+    "empty": {
+      "text": "Nothing matches those filters yet —",
+      "link": { "label": "ask us what’s coming", "href": "https://wa.me/918501801995" }
+    }
+  },
+  "ticket": {
+    "cursor": "View",
+    "agePrefix": "Ages",
+    "seatsLeft": "Only {count} seats left"
+  }
+}

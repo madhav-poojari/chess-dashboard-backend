@@ -1,0 +1,455 @@
+{
+  "meta": {
+    "title": "Outdoor Classroom",
+    "description": "Experiential outdoor learning for children, schools, families and organisations across India."
+  },
+  "hero": {
+    "tagline": "Learning beyond the classroom",
+    "headline": [
+      "LIFE WAS NEVER",
+      "MEANT TO BE",
+      "EXPERIENCED",
+      "INDOORS."
+    ],
+    "headlineLabel": "Life was never meant to be experienced indoors.",
+    "pills": [
+      {
+        "label": "Rock Climbing",
+        "icon": "climbing",
+        "colour": "blue",
+        "depth": 8,
+        "rotate": -6,
+        "line": 1,
+        "side": "right"
+      },
+      {
+        "label": "Stargazing",
+        "icon": "stargazing",
+        "colour": "purple",
+        "depth": 12,
+        "rotate": 5,
+        "line": 1,
+        "side": "left"
+      },
+      {
+        "label": "Campfires",
+        "icon": "campfire",
+        "colour": "pink",
+        "depth": 10,
+        "rotate": -4,
+        "line": 3,
+        "side": "right"
+      },
+      {
+        "label": "Kids in Mud",
+        "icon": "leaf",
+        "colour": "green",
+        "depth": 14,
+        "rotate": 7,
+        "line": 3,
+        "side": "left"
+      }
+    ],
+    "subtitle": [
+      "Adventure. Nature. Challenge. Curiosity.",
+      "Experiences designed for people who believe growth happens outside comfort zones."
+    ],
+    "fan": {
+      "leftLabel": "Ages 5 to 50+",
+      "rightLabel": "Pan-India journeys",
+      "photos": [
+        {
+          "photo": "climb",
+          "alt": "Rock climbing on a granite face",
+          "position": -2
+        },
+        {
+          "photo": "mud",
+          "alt": "Kids playing in a muddy stream",
+          "position": -1
+        },
+        {
+          "photo": "hikeHill",
+          "alt": "Two people hiking across a green hillside",
+          "position": 0
+        },
+        {
+          "photo": "campfire",
+          "alt": "Friends around a campfire",
+          "position": 1
+        },
+        {
+          "photo": "starsTent",
+          "alt": "A tent under a starry sky",
+          "position": 2
+        }
+      ]
+    },
+    "primaryButton": {
+      "label": "Explore Experiences",
+      "href": "/programs"
+    },
+    "secondaryButton": {
+      "label": "Build a Custom Journey",
+      "href": "#"
+    },
+    "micro": "1000+ people and counting",
+    "scribble": [
+      "— We don’t plan trips.",
+      "we create moments that stay."
+    ],
+    "journalTeaser": {
+      "photo": "hikeGroup",
+      "kicker": "Photo Journal",
+      "badge": "Latest",
+      "title": "Fresh from the trail",
+      "link": "See recent stories"
+    },
+    "hangTag": {
+      "status": "Seats open",
+      "button": "Book a spot"
+    }
+  },
+  "intro": {
+    "checklist": {
+      "kicker": "Quick question.",
+      "heading": "When was the last time you…",
+      "questions": [
+        "Did something without checking your phone first?",
+        "Went somewhere with no network?",
+        "Learned something without watching a tutorial?",
+        "Felt genuinely uncomfortable in a good way?",
+        "Came back from a weekend with an actual story?"
+      ],
+      "messages": [
+        "If you had to think about it… we should probably talk.",
+        "One! A promising start. Let’s get you a second.",
+        "Two. You’re halfway out the door.",
+        "Three! Okay, you’re basically an explorer already.",
+        "Four?! We need you on our next trip.",
+        "All five. Please come lead one of our camps. 🏕️"
+      ]
+    },
+    "whoWeAre": {
+      "kicker": "Who we are",
+      "heading": "We Don’t Plan Trips.",
+      "lead": "We create moments where people…",
+      "moments": [
+        "Discover confidence.",
+        "Learn through doing.",
+        "Work together naturally.",
+        "Disconnect from routine.",
+        "Reconnect with the world around them.",
+        "Realise they’re capable of much more than they thought."
+      ],
+      "note": "Some lessons simply cannot be learned indoors."
+    },
+    "stats": [
+      {
+        "value": 1000,
+        "label": "people who stepped outside with us",
+        "colour": "green",
+        "delay": ".15s"
+      },
+      {
+        "value": 150,
+        "label": "programs designed & run",
+        "colour": "yellow",
+        "delay": ".1s"
+      },
+      {
+        "value": 50,
+        "label": "camps under the stars",
+        "colour": "purple",
+        "delay": ".15s"
+      }
+    ],
+    "photo": {
+      "photo": "kidsDrawing",
+      "alt": "Children drawing outdoors"
+    },
+    "story": {
+      "kicker": "Learning beyond the classroom",
+      "heading": "We’re a learning company that happens to work outdoors.",
+      "text": "Since 2014, our educators, climbers and naturalists have turned forests, farms, forts and mountains across India into classrooms — for kids, schools, families and teams.",
+      "link": {
+        "label": "Our story",
+        "href": "#"
+      }
+    }
+  },
+  "marquee": [
+    {
+      "word": "Rock climbing",
+      "sticker": "climb-it"
+    },
+    {
+      "word": "Stargazing",
+      "sticker": "under-the-stars"
+    },
+    {
+      "word": "Mud play",
+      "sticker": "mud-approved"
+    },
+    {
+      "word": "Campfires",
+      "sticker": "campfire-stories"
+    },
+    {
+      "word": "Heritage walks",
+      "sticker": "find-your-own-path"
+    },
+    {
+      "word": "Bug hunts",
+      "sticker": "stay-curious"
+    },
+    {
+      "word": "No Wi-Fi",
+      "sticker": "no-wifi-better-connection"
+    }
+  ],
+  "audience": {
+    "label": "Who it’s for",
+    "heading": [
+      {
+        "text": "Not Everyone Steps Outside",
+        "style": "muted"
+      },
+      {
+        "text": "For The Same Reason."
+      }
+    ],
+    "cards": [
+      {
+        "title": "Experiences",
+        "text": "For explorers, families, communities, weekend adventurers.",
+        "href": "/programs",
+        "photo": "hikeHill",
+        "colour": "green",
+        "icon": "mountains",
+        "tilt": "-1.5deg",
+        "cursor": "Go explore"
+      },
+      {
+        "title": "Schools",
+        "text": "Because education deserves better than four walls.",
+        "href": "/schools",
+        "photo": "kidsDrawing",
+        "colour": "yellow",
+        "icon": "school",
+        "tilt": "1deg",
+        "cursor": "Learn beyond",
+        "delay": ".08s"
+      },
+      {
+        "title": "Corporates",
+        "text": "Because trust falls are not enough.",
+        "href": "#",
+        "photo": "hikeGroup",
+        "colour": "blue",
+        "icon": "team",
+        "tilt": "-1deg",
+        "cursor": "Build teams"
+      },
+      {
+        "title": "Curated",
+        "text": "Because weirdly specific ideas become the best adventures.",
+        "href": "#",
+        "photo": "parentChild",
+        "colour": "pink",
+        "icon": "star",
+        "tilt": "1.5deg",
+        "cursor": "Dream it up"
+      }
+    ]
+  },
+  "upNext": {
+    "label": "Calendar",
+    "heading": [
+      {
+        "text": "Your next weekend",
+        "style": "muted"
+      },
+      {
+        "text": "is already planned."
+      }
+    ],
+    "button": {
+      "label": "See the full calendar →",
+      "href": "/calendar"
+    },
+    "poster": {
+      "by": "OUTDOOR CLASSROOM’S",
+      "eyebrow": "up next",
+      "bookButton": "Book a spot →",
+      "calendarButton": {
+        "label": "Full calendar",
+        "href": "/calendar"
+      },
+      "ticket": "ADMIT ONE EXPLORER"
+    }
+  },
+  "comparison": {
+    "label": "Spot the difference",
+    "heading": [
+      {
+        "text": "This Isn’t Your"
+      },
+      {
+        "text": "Average",
+        "style": "hl"
+      },
+      {
+        "text": "Weekend."
+      }
+    ],
+    "most": {
+      "title": "Most weekends",
+      "items": [
+        "Wake up late.",
+        "Scroll Instagram.",
+        "Order food.",
+        "Watch Netflix.",
+        "Sleep.",
+        "Forget entire weekend by Monday."
+      ]
+    },
+    "ours": {
+      "title": "Our weekends",
+      "items": [
+        "Wake up in the mountains.",
+        "Cook over fire.",
+        "Cross rivers.",
+        "Learn survival skills.",
+        "Meet strangers who become friends.",
+        "Sleep under stars.",
+        "Remember it forever."
+      ],
+      "photos": [
+        "campfireNight",
+        "hikeTrail",
+        "starsMan"
+      ]
+    },
+    "note": "One of these is significantly more memorable."
+  },
+  "resume": {
+    "kicker": "our resume",
+    "heading": [
+      {
+        "text": "Our Resume Is"
+      },
+      {
+        "text": "Slightly",
+        "style": "hl"
+      },
+      {
+        "text": "Unusual."
+      }
+    ],
+    "lead": "We’ve helped people…",
+    "achievements": [
+      "Sleep in tents voluntarily.",
+      "Wake up at 4AM and somehow enjoy it.",
+      "Forget their phones for entire weekends.",
+      "Learn to build fires.",
+      "Climb things they were scared of.",
+      "Trust complete strangers.",
+      "Discover confidence they didn’t know they had."
+    ],
+    "photos": [
+      {
+        "photo": "starsTent",
+        "caption": "night 1, no signal",
+        "rotate": -6,
+        "tape": "tape--blue",
+        "tapePosition": {
+          "top": -10,
+          "left": -14,
+          "transform": "rotate(-35deg)"
+        }
+      },
+      {
+        "photo": "climb",
+        "caption": "she made it up!",
+        "rotate": 5,
+        "tape": "",
+        "tapePosition": {
+          "top": -10,
+          "right": -14,
+          "transform": "rotate(35deg)"
+        }
+      }
+    ],
+    "count": {
+      "before": "And somewhere along the way… we’ve created experiences for",
+      "value": 1000,
+      "after": "people and counting."
+    }
+  },
+  "journal": {
+    "label": "Photo journal",
+    "heading": [
+      {
+        "text": "Fresh from",
+        "style": "muted"
+      },
+      {
+        "text": "the trail."
+      }
+    ],
+    "link": {
+      "label": "Open the photo journal",
+      "href": "/journal"
+    }
+  },
+  "testimonials": {
+    "label": "Testimonials",
+    "heading": [
+      {
+        "text": "Stories Worth Telling,",
+        "style": "muted"
+      },
+      {
+        "text": "Voices Worth Hearing."
+      }
+    ],
+    "items": [
+      {
+        "quote": "“I love the nature hikes! I learned so much about plants and animals ❤️”",
+        "avatar": "👦🏽",
+        "name": "Young explorer",
+        "program": "Nature hike",
+        "sticker": "nature-kid"
+      },
+      {
+        "quote": "[Parent testimonial — client to supply]",
+        "avatar": "?",
+        "name": "Name",
+        "program": "Program attended",
+        "isPlaceholder": true
+      },
+      {
+        "quote": "[School / teacher testimonial — client to supply]",
+        "avatar": "?",
+        "name": "Name, School",
+        "program": "Program attended",
+        "isPlaceholder": true
+      }
+    ]
+  },
+  "finale": {
+    "heading": "You’ve Been Indoors Long Enough.",
+    "lines": [
+      "The mountains are still there.",
+      "The forests are still growing.",
+      "The rivers still flow.",
+      "The world is ridiculously interesting.",
+      "You just have to step outside."
+    ],
+    "button": {
+      "label": "Find Your Next Experience →",
+      "href": "/programs"
+    }
+  }
+}

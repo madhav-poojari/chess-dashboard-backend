@@ -63,6 +63,8 @@ func (a *API) routes() {
 	scraperH := NewScraperHandler(ss, a.cfg)
 	referralH := NewReferralHandler(ss)
 
+	a.outdoorRoutes() // Outdoor Classroom website: /outdoor/... (see outdoor_routes.go)
+
 	r := a.router
 	// auth routes
 	r.Route("/auth", func(r chi.Router) {
