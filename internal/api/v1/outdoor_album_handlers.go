@@ -15,7 +15,10 @@ import (
 	"github.com/madhava-poojari/dashboard-api/internal/utils"
 )
 
-const ocMaxPhotos = 50
+const (
+	ocMaxPhotos   = 50
+	ocStackPhotos = 4 // how many photos the album list sends, for the stack of each album
+)
 
 // albumView is what the website receives: the album plus its cover and photo count.
 type albumView struct {
@@ -38,6 +41,20 @@ func (h *OutdoorHandler) view(a models.OCAlbum, withPhotos bool) albumView {
 	return v
 }
 
+// stackPhotos picks the photos shown on an album's stack: the cover on top, then the next ones.
+func stackPhotos(v albumView) []models.OCPhoto {
+	cover, rest := []models.OCPhoto{}, []models.OCPhoto{}
+	for _, p := range v.Photos {
+		if p.URL == v.CoverURL && len(cover) == 0 {
+			cover = append(cover, p)
+		} else {
+			rest = append(rest, p)
+		}
+	}
+	all := append(cover, rest...)
+	return all[:min(len(all), ocStackPhotos)]
+}
+
 func (h *OutdoorHandler) listAlbums(w http.ResponseWriter, r *http.Request, includeEmpty bool) {
 	albums, err := h.store.OCListAlbums(r.Context())
 	if err != nil {
@@ -47,7 +64,9 @@ func (h *OutdoorHandler) listAlbums(w http.ResponseWriter, r *http.Request, incl
 	views := []albumView{}
 	for _, a := range albums {
 		if includeEmpty || len(a.Photos) > 0 { // visitors never see an album with no photos yet
-			views = append(views, h.view(a, false))
+			v := h.view(a, true)
+			v.Photos = stackPhotos(v)
+			views = append(views, v)
 		}
 	}
 	ocOK(w, http.StatusOK, views)
@@ -124,12 +143,17 @@ func validateAlbum(f *albumForm) error {
 
 var notSlug = regexp.MustCompile(`[^a-z0-9]+`)
 
+// slugify keeps only letters and digits, safe to put in an address.
+func slugify(text, fallback string) string {
+	if s := strings.Trim(notSlug.ReplaceAllString(strings.ToLower(text), "-"), "-"); s != "" {
+		return s
+	}
+	return fallback
+}
+
 // albumSlug makes the address of an album, e.g. "hues-of-hampi-2026-12-1a2b".
 func albumSlug(title, date string) string {
-	base := strings.Trim(notSlug.ReplaceAllString(strings.ToLower(title), "-"), "-")
-	if base == "" {
-		base = "album"
-	}
+	base := slugify(title, "album")
 	month := date
 	if len(month) > 7 {
 		month = month[:7]
@@ -198,6 +222,25 @@ func (h *OutdoorHandler) DeleteAlbum(w http.ResponseWriter, r *http.Request) {
 	ocOK(w, http.StatusOK, nil)
 }
 
+// readPhoto takes the uploaded picture (form field "file") and cleans it.
+// It answers the request itself when something is wrong.
+func readPhoto(w http.ResponseWriter, r *http.Request) ([]byte, bool) {
+	r.Body = http.MaxBytesReader(w, r.Body, ocMaxUpload)
+	file, _, err := r.FormFile("file")
+	if err != nil {
+		ocError(w, http.StatusBadRequest, "choose a photo up to 10 MB")
+		return nil, false
+	}
+	defer file.Close()
+
+	clean, err := cleanJPEG(file)
+	if err != nil {
+		ocError(w, http.StatusBadRequest, err.Error())
+		return nil, false
+	}
+	return clean, true
+}
+
 // POST /outdoor/admin/albums/{id}/photos  (form field "file"): one photo per request.
 func (h *OutdoorHandler) UploadPhoto(w http.ResponseWriter, r *http.Request) {
 	a, err := h.store.OCGetAlbum(r.Context(), "id", chi.URLParam(r, "id"))
@@ -209,20 +252,11 @@ func (h *OutdoorHandler) UploadPhoto(w http.ResponseWriter, r *http.Request) {
 		ocError(w, http.StatusBadRequest, "an album can have up to 50 photos")
 		return
 	}
-	r.Body = http.MaxBytesReader(w, r.Body, ocMaxUpload)
-	file, _, err := r.FormFile("file")
-	if err != nil {
-		ocError(w, http.StatusBadRequest, "choose a photo up to 10 MB")
+	clean, ok := readPhoto(w, r)
+	if !ok {
 		return
 	}
-	defer file.Close()
-
-	clean, err := cleanJPEG(file)
-	if err != nil {
-		ocError(w, http.StatusBadRequest, err.Error())
-		return
-	}
-	key, err := h.media.save(a.ID, clean)
+	key, err := h.media.save("albums/"+a.ID, clean)
 	if err != nil {
 		ocFail(w, err)
 		return

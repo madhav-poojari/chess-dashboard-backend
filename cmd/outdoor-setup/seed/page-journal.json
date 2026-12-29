@@ -9,6 +9,7 @@
   "photoCountOne": "{count} photo",
   "photoCountMany": "{count} photos",
   "empty": "No albums yet. Check back soon.",
+  "open": "Open album",
   "back": "All albums",
   "notFound": "This album could not be found.",
   "viewer": { "close": "Close", "previous": "Previous photo", "next": "Next photo", "open": "Open photo" }

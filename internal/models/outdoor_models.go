@@ -30,9 +30,11 @@ func (OCRefreshToken) TableName() string { return "oc_refresh_tokens" }
 // OCEvent is one dated run of a program. The JSON names are what the website reads.
 // Dates are "YYYY-MM-DD" text: they are calendar days, with no time zone.
 type OCEvent struct {
-	ID          string    `gorm:"primaryKey" json:"id"`
-	Program     string    `gorm:"not null" json:"program"`
-	Title       string    `gorm:"not null" json:"title"`
+	ID      string `gorm:"primaryKey" json:"id"`
+	Program string `gorm:"not null" json:"program"`
+	Title   string `gorm:"not null" json:"title"`
+	// Category is only set when Program is a name typed by staff, not one from the catalogue.
+	Category    string    `json:"category"`
 	Start       string    `gorm:"column:start_date;not null;index" json:"start"`
 	End         string    `gorm:"column:end_date" json:"end"`
 	City        string    `gorm:"not null" json:"city"`

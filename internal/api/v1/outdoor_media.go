@@ -51,12 +51,12 @@ func newOutdoorMedia(cfg *config.Config) *outdoorMedia {
 	return m
 }
 
-func (m *outdoorMedia) save(albumID string, data []byte) (string, error) {
+func (m *outdoorMedia) save(folder string, data []byte) (string, error) {
 	if m.useR2 && m.publicURL == "" {
 		return "", errors.New("OUTDOOR_MEDIA_URL is not set")
 	}
 	// bytes.Reader (not a Buffer): the R2 upload needs to be able to rewind
-	return m.files.SaveFile("outdoor/albums/"+albumID, "photo.jpg", bytes.NewReader(data))
+	return m.files.SaveFile("outdoor/"+folder, "photo.jpg", bytes.NewReader(data))
 }
 
 // remove deletes an uploaded file. Starter photos ("/assets/…") are not ours to delete.

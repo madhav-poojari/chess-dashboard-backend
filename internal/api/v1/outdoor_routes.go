@@ -49,6 +49,7 @@ func (a *API) outdoorRoutes() {
 			r.Post("/events", h.CreateEvent)
 			r.Put("/events/{id}", h.UpdateEvent)
 			r.Delete("/events/{id}", h.DeleteEvent)
+			r.Post("/event-pictures", h.UploadEventPicture)
 
 			r.Get("/albums", h.AdminListAlbums)
 			r.Post("/albums", h.CreateAlbum)

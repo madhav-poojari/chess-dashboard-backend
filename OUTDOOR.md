@@ -11,7 +11,7 @@ A second website served by this backend, under `/api/v1/outdoor`. It does not ch
 ## Endpoints
 - Public: `GET /content/{name}`, `/events`, `/albums`, `/albums/{slug}`
 - Login: `POST /auth/login`, `/auth/refresh`, `/auth/logout`
-- Staff: `/admin/events`, `/admin/albums`, `/admin/photos` (see `internal/api/v1/outdoor_routes.go`)
+- Staff: `/admin/events`, `/admin/event-pictures`, `/admin/albums`, `/admin/photos` (see `internal/api/v1/outdoor_routes.go`)
 
 ## Setting up a real server
 1. Deploy as usual (the `oc_` tables are created on start).

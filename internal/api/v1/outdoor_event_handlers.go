@@ -7,6 +7,7 @@ import (
 	"fmt"
 	"net/http"
 	"net/url"
+	"regexp"
 	"strings"
 	"time"
 	"unicode/utf8"
@@ -33,44 +34,67 @@ func (h *OutdoorHandler) readEvent(w http.ResponseWriter, r *http.Request) (*mod
 	if !ocDecode(w, r, &e) {
 		return nil, false
 	}
-	slugs, err := h.programSlugs(r)
+	slugs, categories, err := h.catalogueKeys(r)
 	if err != nil {
 		ocFail(w, err)
 		return nil, false
 	}
-	if err := validateEvent(&e, slugs); err != nil {
+	if err := validateEvent(&e, slugs, categories); err != nil {
 		ocError(w, http.StatusBadRequest, err.Error())
 		return nil, false
 	}
 	return &e, true
 }
 
-func (h *OutdoorHandler) programSlugs(r *http.Request) (map[string]bool, error) {
+// catalogueKeys returns the program slugs and the category keys the website knows.
+func (h *OutdoorHandler) catalogueKeys(r *http.Request) (map[string]bool, map[string]bool, error) {
 	data, err := h.store.OCContent(r.Context(), "programs")
 	if err != nil {
-		return nil, err
+		return nil, nil, err
 	}
 	var catalogue struct {
-		Programs []struct {
+		Categories map[string]json.RawMessage `json:"categories"`
+		Programs   []struct {
 			Slug string `json:"slug"`
 		} `json:"programs"`
 	}
 	if err := json.Unmarshal([]byte(data), &catalogue); err != nil {
-		return nil, err
+		return nil, nil, err
 	}
-	slugs := map[string]bool{}
+	slugs, categories := map[string]bool{}, map[string]bool{}
 	for _, p := range catalogue.Programs {
 		slugs[p.Slug] = true
 	}
-	return slugs, nil
+	for key := range catalogue.Categories {
+		categories[key] = true
+	}
+	return slugs, categories, nil
 }
+
+// POST /outdoor/admin/event-pictures (form field "file") → { url } to save with an event.
+// shortcut: pictures no event uses any more stay in storage (duplicated events share them); add a cleanup if space matters.
+func (h *OutdoorHandler) UploadEventPicture(w http.ResponseWriter, r *http.Request) {
+	clean, ok := readPhoto(w, r)
+	if !ok {
+		return
+	}
+	key, err := h.media.save("events", clean)
+	if err != nil {
+		ocFail(w, err)
+		return
+	}
+	ocOK(w, http.StatusCreated, map[string]string{"url": h.media.url(key)})
+}
+
+// a picture uploaded here and kept on disk has a path instead of an https address
+var uploadedPicture = regexp.MustCompile("^" + ocMediaPrefix + `outdoor/events/\d+\.jpg$`)
 
 func (h *OutdoorHandler) CreateEvent(w http.ResponseWriter, r *http.Request) {
 	e, ok := h.readEvent(w, r)
 	if !ok {
 		return
 	}
-	e.ID = fmt.Sprintf("%s-%s-%s", e.Program, strings.ReplaceAll(e.Start, "-", ""), utils.RandomToken()[:6])
+	e.ID = fmt.Sprintf("%s-%s-%s", slugify(e.Program, "event"), strings.ReplaceAll(e.Start, "-", ""), utils.RandomToken()[:6])
 	if err := h.store.OCCreateEvent(r.Context(), e); err != nil {
 		ocFail(w, err)
 		return
@@ -100,7 +124,7 @@ func (h *OutdoorHandler) DeleteEvent(w http.ResponseWriter, r *http.Request) {
 }
 
 // validateEvent trims the text fields and checks every rule of the admin form.
-func validateEvent(e *models.OCEvent, programs map[string]bool) error {
+func validateEvent(e *models.OCEvent, programs, categories map[string]bool) error {
 	texts := []struct {
 		name     string
 		value    *string
@@ -127,8 +151,10 @@ func validateEvent(e *models.OCEvent, programs map[string]bool) error {
 			return err
 		}
 	}
-	if !programs[e.Program] {
-		return errors.New("unknown program")
+	if programs[e.Program] {
+		e.Category = "" // a catalogue program brings its own category
+	} else if !categories[e.Category] {
+		return errors.New("choose a category for the new program")
 	}
 	start, err := time.Parse(time.DateOnly, e.Start)
 	if err != nil {
@@ -157,7 +183,7 @@ func validateEvent(e *models.OCEvent, programs map[string]bool) error {
 	}
 	// only https links: anything else (e.g. "javascript:") could run code in a visitor's browser
 	for _, link := range []string{e.PaymentLink, e.Image} {
-		if link == "" {
+		if link == "" || (link == e.Image && uploadedPicture.MatchString(link)) {
 			continue
 		}
 		if u, err := url.Parse(link); err != nil || u.Scheme != "https" || u.Host == "" {

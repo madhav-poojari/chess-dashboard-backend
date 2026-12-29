@@ -25,8 +25,9 @@ func goodEvent() models.OCEvent {
 
 func TestValidateEvent(t *testing.T) {
 	programs := map[string]bool{"starry-night": true}
+	categories := map[string]bool{"in-city": true}
 	ok := goodEvent()
-	if err := validateEvent(&ok, programs); err != nil {
+	if err := validateEvent(&ok, programs, categories); err != nil {
 		t.Fatalf("good event rejected: %v", err)
 	}
 	bad := map[string]func(e *models.OCEvent){
@@ -47,9 +48,55 @@ func TestValidateEvent(t *testing.T) {
 	for name, breakIt := range bad {
 		e := goodEvent()
 		breakIt(&e)
-		if validateEvent(&e, programs) == nil {
+		if validateEvent(&e, programs, categories) == nil {
 			t.Errorf("%s was accepted", name)
 		}
+	}
+}
+
+func TestValidateEventWithTypedProgram(t *testing.T) {
+	programs, categories := map[string]bool{"starry-night": true}, map[string]bool{"in-city": true}
+	e := goodEvent()
+	e.Program, e.Category = "Kite Day / 2027", "in-city"
+	if err := validateEvent(&e, programs, categories); err != nil || e.Category != "in-city" {
+		t.Fatalf("typed program: %v %q", err, e.Category)
+	}
+	if got := slugify(e.Program, "event"); got != "kite-day-2027" {
+		t.Fatalf("slug %q", got)
+	}
+	listed := goodEvent()
+	listed.Category = "anything"
+	if err := validateEvent(&listed, programs, categories); err != nil || listed.Category != "" {
+		t.Fatalf("catalogue program: %v %q", err, listed.Category)
+	}
+}
+
+func TestEventPictureAddress(t *testing.T) {
+	programs, categories := map[string]bool{"starry-night": true}, map[string]bool{}
+	for address, allowed := range map[string]bool{
+		ocMediaPrefix + "outdoor/events/123.jpg":       true,
+		ocMediaPrefix + "outdoor/events/../secret.jpg": false,
+		"/assets/img/x.jpg":                            false,
+	} {
+		e := goodEvent()
+		e.Image = address
+		if err := validateEvent(&e, programs, categories); (err == nil) != allowed {
+			t.Errorf("%s: %v", address, err)
+		}
+	}
+}
+
+func TestStackPhotosPutsCoverOnTop(t *testing.T) {
+	v := albumView{CoverURL: "f"}
+	for _, url := range []string{"a", "b", "c", "d", "e", "f"} {
+		v.Photos = append(v.Photos, models.OCPhoto{URL: url})
+	}
+	got := ""
+	for _, p := range stackPhotos(v) {
+		got += p.URL
+	}
+	if got != "fabc" {
+		t.Fatalf("got %q", got)
 	}
 }
 
